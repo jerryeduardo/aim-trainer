@@ -1,0 +1,2 @@
+cd 'C:\Users\Jerry\Desktop\Aim Trainer'
+pyinstaller --onefile --windowed --icon=assets\\icons\\64x64\\aim-trainer.ico --add-data "assets\\audio\\disparo-revolver-vintage-cowboys.mp3;assets\\audio" --add-data "assets\\icons\\aim-trainer.png;assets\\icons" aim-trainer.py
